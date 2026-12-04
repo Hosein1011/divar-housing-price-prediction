@@ -1,0 +1,16 @@
+# Datasets, submissions, and local archives (exceeds GitHub limits or private)
+*.csv
+!experiment_history.csv
+*.zip
+*.pdf
+
+# Internal notes and assignment brief
+agent.md
+assignment.txt
+
+# Jupyter & Python artifacts
+.jupyter_runtime/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
